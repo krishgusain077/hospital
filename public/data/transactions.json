@@ -1,0 +1,434 @@
+[
+  {
+    "transaction_id": "QT-0001",
+    "date": "2026-11-02",
+    "patient_ref": "PAT-006",
+    "service": "Health package",
+    "amount_inr": 2700,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0002",
+    "date": "2026-11-03",
+    "patient_ref": "PAT-011",
+    "service": "Procedure",
+    "amount_inr": 5850,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0003",
+    "date": "2026-11-04",
+    "patient_ref": "PAT-016",
+    "service": "Diagnostics",
+    "amount_inr": 1400,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0004",
+    "date": "2026-11-05",
+    "patient_ref": "PAT-003",
+    "service": "Pharmacy",
+    "amount_inr": 580,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0005",
+    "date": "2026-11-06",
+    "patient_ref": "PAT-008",
+    "service": "Consultation",
+    "amount_inr": 750,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0006",
+    "date": "2026-11-07",
+    "patient_ref": "PAT-013",
+    "service": "Health package",
+    "amount_inr": 2450,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0007",
+    "date": "2026-11-08",
+    "patient_ref": "PAT-018",
+    "service": "Procedure",
+    "amount_inr": 5600,
+    "status": "Pending",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0008",
+    "date": "2026-11-09",
+    "patient_ref": "PAT-005",
+    "service": "Diagnostics",
+    "amount_inr": 1500,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0009",
+    "date": "2026-11-10",
+    "patient_ref": "PAT-010",
+    "service": "Pharmacy",
+    "amount_inr": 680,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0010",
+    "date": "2026-11-11",
+    "patient_ref": "PAT-015",
+    "service": "Consultation",
+    "amount_inr": 850,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0011",
+    "date": "2026-11-12",
+    "patient_ref": "PAT-002",
+    "service": "Health package",
+    "amount_inr": 2550,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0012",
+    "date": "2026-11-13",
+    "patient_ref": "PAT-007",
+    "service": "Procedure",
+    "amount_inr": 5700,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0013",
+    "date": "2026-11-14",
+    "patient_ref": "PAT-012",
+    "service": "Diagnostics",
+    "amount_inr": 1250,
+    "status": "Refunded",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0014",
+    "date": "2026-11-15",
+    "patient_ref": "PAT-017",
+    "service": "Pharmacy",
+    "amount_inr": 430,
+    "status": "Pending",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0015",
+    "date": "2026-11-16",
+    "patient_ref": "PAT-004",
+    "service": "Consultation",
+    "amount_inr": 950,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0016",
+    "date": "2026-11-17",
+    "patient_ref": "PAT-009",
+    "service": "Health package",
+    "amount_inr": 2650,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0017",
+    "date": "2026-11-18",
+    "patient_ref": "PAT-014",
+    "service": "Procedure",
+    "amount_inr": 5800,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0018",
+    "date": "2026-11-19",
+    "patient_ref": "PAT-001",
+    "service": "Diagnostics",
+    "amount_inr": 1350,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0019",
+    "date": "2026-11-20",
+    "patient_ref": "PAT-006",
+    "service": "Pharmacy",
+    "amount_inr": 530,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0020",
+    "date": "2026-11-21",
+    "patient_ref": "PAT-011",
+    "service": "Consultation",
+    "amount_inr": 700,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0021",
+    "date": "2026-11-22",
+    "patient_ref": "PAT-016",
+    "service": "Health package",
+    "amount_inr": 2400,
+    "status": "Pending",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0022",
+    "date": "2026-11-23",
+    "patient_ref": "PAT-003",
+    "service": "Procedure",
+    "amount_inr": 5900,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0023",
+    "date": "2026-11-24",
+    "patient_ref": "PAT-008",
+    "service": "Diagnostics",
+    "amount_inr": 1450,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0024",
+    "date": "2026-11-01",
+    "patient_ref": "PAT-013",
+    "service": "Pharmacy",
+    "amount_inr": 630,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0025",
+    "date": "2026-11-02",
+    "patient_ref": "PAT-018",
+    "service": "Consultation",
+    "amount_inr": 800,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0026",
+    "date": "2026-11-03",
+    "patient_ref": "PAT-005",
+    "service": "Health package",
+    "amount_inr": 2500,
+    "status": "Refunded",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0027",
+    "date": "2026-11-04",
+    "patient_ref": "PAT-010",
+    "service": "Procedure",
+    "amount_inr": 5650,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0028",
+    "date": "2026-11-05",
+    "patient_ref": "PAT-015",
+    "service": "Diagnostics",
+    "amount_inr": 1200,
+    "status": "Pending",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0029",
+    "date": "2026-11-06",
+    "patient_ref": "PAT-002",
+    "service": "Pharmacy",
+    "amount_inr": 730,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0030",
+    "date": "2026-11-07",
+    "patient_ref": "PAT-007",
+    "service": "Consultation",
+    "amount_inr": 900,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0031",
+    "date": "2026-11-08",
+    "patient_ref": "PAT-012",
+    "service": "Health package",
+    "amount_inr": 2600,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0032",
+    "date": "2026-11-09",
+    "patient_ref": "PAT-017",
+    "service": "Procedure",
+    "amount_inr": 5750,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0033",
+    "date": "2026-11-10",
+    "patient_ref": "PAT-004",
+    "service": "Diagnostics",
+    "amount_inr": 1300,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0034",
+    "date": "2026-11-11",
+    "patient_ref": "PAT-009",
+    "service": "Pharmacy",
+    "amount_inr": 480,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0035",
+    "date": "2026-11-12",
+    "patient_ref": "PAT-014",
+    "service": "Consultation",
+    "amount_inr": 650,
+    "status": "Pending",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0036",
+    "date": "2026-11-13",
+    "patient_ref": "PAT-001",
+    "service": "Health package",
+    "amount_inr": 2700,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0037",
+    "date": "2026-11-14",
+    "patient_ref": "PAT-006",
+    "service": "Procedure",
+    "amount_inr": 5850,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0038",
+    "date": "2026-11-15",
+    "patient_ref": "PAT-011",
+    "service": "Diagnostics",
+    "amount_inr": 1400,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0039",
+    "date": "2026-11-16",
+    "patient_ref": "PAT-016",
+    "service": "Pharmacy",
+    "amount_inr": 580,
+    "status": "Refunded",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0040",
+    "date": "2026-11-17",
+    "patient_ref": "PAT-003",
+    "service": "Consultation",
+    "amount_inr": 750,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0041",
+    "date": "2026-11-18",
+    "patient_ref": "PAT-008",
+    "service": "Health package",
+    "amount_inr": 2450,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0042",
+    "date": "2026-11-19",
+    "patient_ref": "PAT-013",
+    "service": "Procedure",
+    "amount_inr": 5600,
+    "status": "Pending",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0043",
+    "date": "2026-11-20",
+    "patient_ref": "PAT-018",
+    "service": "Diagnostics",
+    "amount_inr": 1500,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0044",
+    "date": "2026-11-21",
+    "patient_ref": "PAT-005",
+    "service": "Pharmacy",
+    "amount_inr": 680,
+    "status": "Paid",
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "QT-0045",
+    "date": "2026-11-22",
+    "patient_ref": "PAT-010",
+    "service": "Consultation",
+    "amount_inr": 850,
+    "status": "Paid",
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "QT-0046",
+    "date": "2026-11-23",
+    "patient_ref": "PAT-015",
+    "service": "Health package",
+    "amount_inr": 2550,
+    "status": "Paid",
+    "payment_method": "Cash"
+  },
+  {
+    "transaction_id": "QT-0047",
+    "date": "2026-11-24",
+    "patient_ref": "PAT-002",
+    "service": "Procedure",
+    "amount_inr": 5700,
+    "status": "Paid",
+    "payment_method": "Bank transfer"
+  },
+  {
+    "transaction_id": "QT-0048",
+    "date": "2026-11-01",
+    "patient_ref": "PAT-007",
+    "service": "Diagnostics",
+    "amount_inr": 1250,
+    "status": "Paid",
+    "payment_method": "Card"
+  }
+]

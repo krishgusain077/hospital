@@ -1,0 +1,55 @@
+:root {
+  --navy: #112743;
+  --teal: #087E83;
+  --mint: #DDF5EF;
+  --ink: #182A3E;
+  --muted: #607487;
+  --canvas: #F3F7FA;
+  --white: #FFFFFF;
+  --radius-card: 1rem;
+  --radius-button: 0.625rem;
+  --font: Inter, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+/* Skip to main content link */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 999;
+  padding: 0.5rem 1rem;
+  background: var(--teal);
+  color: var(--white);
+  border-radius: var(--radius-button);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.1s;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}

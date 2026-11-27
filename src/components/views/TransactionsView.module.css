@@ -1,0 +1,67 @@
+.view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filterLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.filterGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: 0.3rem 0.75rem;
+  border: 1.5px solid #d1d5db;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.filterBtn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.filterBtn.activeFilter {
+  border-color: var(--teal);
+  background: var(--teal);
+  color: var(--white);
+}
+
+.resultCount {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+.loadingMsg,
+.errorMsg {
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+  background: var(--white);
+  border-radius: var(--radius-card);
+  border: 1px solid #e2e8f0;
+}
+
+.errorMsg {
+  color: #b91c1c;
+}

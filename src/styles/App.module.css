@@ -1,0 +1,36 @@
+.appShell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+}
+
+.workArea {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  padding: 2rem;
+  flex: 1;
+}
+
+@media (max-width: 1023px) {
+  .appShell {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+
+  .mainContent {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+
+  .mainContent {
+    padding: 1rem;
+  }
+}
